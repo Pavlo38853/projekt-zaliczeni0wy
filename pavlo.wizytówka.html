@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wizytówka zawodowa - Pavlo Atamanchuk, Developer">
+    <title>Pavlo Atamanchuk – Wizytówka</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #222;
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 20px;
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        header, section, aside, footer {
+            background: #ffffff;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+        nav ul, aside ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        nav li, aside li {
+            display: inline;
+            margin: 0 10px;
+        }
+
+        #umiejetnosci ul {
+            list-style-position: inside;
+            padding: 0;
+        }
+
+        a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Pavlo Atamanchuk</h1>
+        <nav aria-label="Główna nawigacja">
+            <ul>
+                <li><a href="#o-mnie">O mnie</a></li>
+                <li><a href="#umiejetnosci">Umiejętności</a></li>
+                <li><a href="#doswiadczenie">Doświadczenie</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="o-mnie">
+            <h2>O mnie</h2>
+            <p>
+                Nazywam się Pavlo i zajmuję się podstawami programowania oraz projektowaniem prostych stron WWW. 
+                Chętnie uczę się nowych technologii i realizuję własne pomysły w sieci.
+            </p>
+        </section>
+
+        <section id="umiejetnosci">
+            <h2>Umiejętności</h2>
+            <ul>
+                <li>Semantyczny HTML5 i dostępność</li>
+                <li>Stylowanie w CSS3</li>
+                <li>Podstawy JavaScript</li>
+                <li>Kontrola wersji za pomocą Git i GitHub</li>
+            </ul>
+        </section>
+
+        <section id="doswiadczenie">
+            <h2>Wybrane projekty</h2>
+            
+            <article>
+                <h3>Semantyczna wizytówka</h3>
+                <p>Projekt zaliczeniowy skupiający się na poprawnej strukturze dokumentu.</p>
+                <p><small>Technologie: HTML5, CSS3</small></p>
+            </article>
+
+            <article>
+                <h3>Strona internetowa – Sklep z ogórkami</h3>
+                <p>Prosta strona internetowa umożliwiająca dodawanie produktów do koszyka oraz podanie adresu i danych do wysyłki.</p>
+                <p><small>Technologie: HTML5, CSS3, JS</small></p>
+            </article>
+        </section>
+
+        <section id="kontakt">
+            <h2>Kontakt</h2>
+            <address>
+                <p>E-mail: <a href="mailto:pavloatamanchuk1210@gmail.com">pavloatamanchuk1210@gmail.com</a></p>
+                <p>Telefon: <a href="tel:+48729378155">+48 729 378 155</a></p>
+                <p>Lokalizacja: Poznań, Polska</p>
+            </address>
+        </section>
+    </main>
+
+    <aside>
+        <h2>Znajdź mnie w sieci</h2>
+        <ul>
+            <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+    </aside>
+
+    <footer>
+        <p> <time datetime="2026">2026</time> Pavlo Atamanchuk. Wszelkie prawa zastrzeżone.</p>
+    </footer>
+</body>
+</html>
